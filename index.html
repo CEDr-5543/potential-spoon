@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чистка авто от снега | Кукковка, Петрозаводск</title>
+    <style>
+        :root {
+            --bg-color: #0b1120;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+            --urgent: #f59e0b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --tg-color: #2AABEE;
+            --wa-color: #25D366;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.5;
+            padding: 16px;
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding-bottom: 40px;
+        }
+
+        header {
+            text-align: center;
+            padding: 24px 12px;
+            background: linear-gradient(180deg, rgba(56, 189, 248, 0.15) 0%, rgba(11, 17, 32, 0) 100%);
+            border-radius: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.2);
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin: 24px 0 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .card.urgent {
+            border: 1px solid var(--urgent);
+            background: linear-gradient(145deg, #1e293b 0%, rgba(245, 158, 11, 0.1) 100%);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 6px;
+            gap: 10px;
+        }
+
+        .card-title {
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--accent);
+            white-space: nowrap;
+        }
+
+        .card.urgent .price {
+            color: var(--urgent);
+        }
+
+        .card-desc {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .feature-item {
+            background: rgba(30, 41, 59, 0.6);
+            padding: 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .feature-item strong {
+            display: block;
+            color: var(--text-main);
+            margin-bottom: 2px;
+            font-size: 14px;
+        }
+
+        .feature-item span {
+            color: var(--text-muted);
+        }
+
+        .cta-block {
+            margin-top: 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 700;
+            font-size: 16px;
+            padding: 16px;
+            border-radius: 14px;
+            transition: transform 0.1s ease, opacity 0.2s ease;
+            text-align: center;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-tg {
+            background-color: var(--tg-color);
+            box-shadow: 0 4px 14px rgba(42, 171, 238, 0.3);
+        }
+
+        .btn-wa {
+            background-color: var(--wa-color);
+            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-call {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 28px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="badge">📍 Кукковка • ул. Сортавальская, Ровио</div>
+        <h1>Чистка авто от снега к вашему выходу</h1>
+        <p class="subtitle">Пока вы пьёте утренний кофе — ваша машина уже чистая и готова к выезду</p>
+    </header>
+
+    <div class="section-title">❄️ Тарифы и услуги</div>
+
+    <div class="card">
+        <div class="card-header">
+            <div class="card-title">Стандарт (Кузов + стёкла)</div>
+            <div class="price">350 – 450 ₽</div>
+        </div>
+        <p class="card-desc">Аккуратно смахну снег мягкой щёткой с крыши, капота, дверей и фары. Очищу стёкла и зеркала. Седан — 350 ₽, кроссовер — 450 ₽.</p>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <div class="card-title">Откапать выезд (Полный)</div>
+            <div class="price">700 ₽</div>
+        </div>
+        <p class="card-desc">Полная чистка автомобиля + расчистка сугроба и бруствера после трактора лопатой, чтобы вы спокойно выехали с парковки.</p>
+    </div>
+
+    <div class="card urgent">
+        <div class="card-header">
+            <div class="card-title">⚡ Срочно / Вне очереди</div>
+            <div class="price">+200 ₽</div>
+        </div>
+        <p class="card-desc">Выхожу к вашей машине в течение 15–20 минут. Идеально, если проспали или нужно срочно ехать.</p>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <div class="card-title">Абонемент на неделю (5 утр)</div>
+            <div class="price">1 400 ₽</div>
+        </div>
+        <p class="card-desc">Закрепляю ваше авто за собой на всю рабочую неделю (Пн–Пт). Машина будет чистой ровно к согласованному времени.</p>
+    </div>
+
+    <div class="section-title">🛡️ Почему соседи доверяют</div>
+    <div class="features">
+        <div class="feature-item">
+            <strong>Без царапин</strong>
+            <span>Использую только мягкую щётку с распушенным ворсом</span>
+        </div>
+        <div class="feature-item">
+            <strong>Живу рядом</strong>
+            <span>Нахожусь на Сортавальской — подхожу быстро</span>
+        </div>
+        <div class="feature-item">
+            <strong>Фотоотчёт</strong>
+            <span>Пришлю фото готовой машины в мессенджер</span>
+        </div>
+        <div class="feature-item">
+            <strong>Оплата по факту</strong>
+            <span>Переводом на карту или наличными после работы</span>
+        </div>
+    </div>
+
+    <div class="section-title">📲 Заказать чистку</div>
+    <div class="cta-block">
+        <!-- ЗАМЕНИ_НА_СВОЙ_ТЕЛЕГРАМ (без символа @) -->
+        <a href="https://t.me" class="btn btn-tg">
+            Написать в Telegram
+        </a>
+
+        <!-- ЗАМЕНИ_НА_СВОЙ_НОМЕР (в формате 79991234567 без плюса) -->
+        <a href="https://wa.me" class="btn btn-wa">
+            Написать в WhatsApp
+        </a>
+
+        <!-- ЗАМЕНИ_НА_СВОЙ_НОМЕР (в формате +79991234567) -->
+        <a href="tel:+79000000000" class="btn btn-call">
+            📞 Позвонить напрямую
+        </a>
+    </div>
+
+    <footer>
+        Работаю ежедневно с 06:30 до 10:00 (и вечером по записи)<br>
+        Петрозаводск, мкр. Кукковка
+    </footer>
+</div>
+
+</body>
+</html>
